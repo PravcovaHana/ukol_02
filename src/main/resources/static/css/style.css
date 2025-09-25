@@ -30,3 +30,59 @@ blockquote {
     border-radius: 1em;
     backdrop-filter: blur(10px);
 }
+
+.background_0 {
+    background-image: url("../images/picture_0.jpg");
+}
+
+.background_1 {
+    background-image: url("../images/picture_1.jpg");
+}
+
+.background_2 {
+    background-image: url("../images/picture_2.jpg");
+}
+
+.background_3 {
+    background-image: url("../images/picture_3.jpg");
+}
+
+.background_4 {
+    background-image: url("../images/picture_4.jpg");
+}
+
+.background_5 {
+    background-image: url("../images/picture_5.jpg");
+}
+
+.background_6 {
+    background-image: url("../images/picture_6.jpg");
+}
+
+.background_7 {
+    background-image: url("../images/picture_7.jpg");
+}
+
+.background_8 {
+    background-image: url("../images/picture_8.jpg");
+}
+
+.background_9 {
+    background-image: url("../images/picture_9.jpg");
+}
+
+.background_10 {
+    background-image: url("../images/picture_10.jpg");
+}
+
+.background_11 {
+    background-image: url("../images/picture_11.jpg");
+}
+
+.background_12 {
+    background-image: url("../images/picture_12.jpg");
+}
+
+
+
+
